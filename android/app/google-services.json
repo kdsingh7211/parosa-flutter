@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "49408279351",
+    "project_id": "parosa-84031",
+    "storage_bucket": "parosa-84031.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49408279351:android:bbf2ce23eb6de6da8010b2",
+        "android_client_info": {
+          "package_name": "com.example.price_list_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEeNMHBLL9UDBAWpi2B19B4r70KQ2gXP0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
